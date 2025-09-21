@@ -1,0 +1,7 @@
+fundo.png
+__pycache__/
+build/
+dist/
+main.exe
+*.spec
+icone.ico
